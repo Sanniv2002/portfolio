@@ -7,7 +7,6 @@ const greetings = [
   "নমস্কার",
   "Hello",
   "नमस्ते",
-  "Hola",
   "Bonjour",
   "こんにちは",
 ];
