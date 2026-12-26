@@ -15,7 +15,7 @@ const experiences = [
       "Developed and maintained robust databases, created endpoints, and implemented CRUD operations to ensure the delivery of high-quality, production-grade applications",
       "Developed Chromium-based automation bots to streamline form filling and reduce manual data entry by 70%, enhancing process efficiency and accuracy",
     ],
-    skills: ["Nest.js", "Typescript", "Javascript", "Next.js", "GCP", "Chrome Extensions"],
+    skills: ["Nest.js", "Typescript", "Javascript", "Next.js", "GCP"],
     achievements: "Achieved a 30% performance boost on the new stack.",
     type: "Intern",
   },
